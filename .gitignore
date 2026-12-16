@@ -1,0 +1,5 @@
+# Nunca subir tokens ni llaves
+.env
+*.db
+__pycache__/
+.venv/
