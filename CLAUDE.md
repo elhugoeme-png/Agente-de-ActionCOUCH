@@ -29,5 +29,7 @@ y dar seguimiento a clientes. Idioma del proyecto y de las respuestas: **españo
 - Esperando al dueño: verificación del negocio y pasos 3 a 5 de la guía.
 - Pendiente de saber: qué número de WhatsApp usarán (si es el que ya usan en la app
   WhatsApp Business, el trámite es distinto) y si Action tiene política de privacidad.
-- Siguiente paso de código: servidor + webhook (Messenger y WhatsApp) + base de clientes
-  + programador de recordatorios.
+- Hecho (código): `agente/` con secuencia semanal de WhatsApp para leads de GoHighLevel
+  (plantillas Marketing `lead_tip_1..8`) y recordatorio de sesión diagnóstico (Utilidad).
+  Los 8 correos de la secuencia los envía GoHighLevel, no este programa.
+- Siguiente paso de código: servidor + webhook (Messenger y WhatsApp) para recibir respuestas.
